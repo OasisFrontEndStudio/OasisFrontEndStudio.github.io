@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OasisFrontEndStudio - Stunning Frontend Demos</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>OasisFrontEndStudio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#demos">Demos</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Welcome to</span>
+                <span class="title-highlight">OasisFrontEndStudio</span>
+                <span class="title-line">Experience the Future of Web</span>
+            </h1>
+            <p class="hero-subtitle">Explore stunning frontend demos that push the boundaries of web technology</p>
+            <a href="#demos" class="btn btn-primary">
+                <span>Explore Demos</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demos Section -->
+    <section id="demos" class="demos">
+        <div class="container">
+            <h2 class="section-title">Featured Demos</h2>
+            <p class="section-subtitle">Discover our collection of interactive web experiences</p>
+            
+            <div class="demos-grid">
+                <!-- Demo 1 -->
+                <div class="demo-card" data-demo="particle-wave">
+                    <div class="demo-preview">
+                        <canvas id="preview-particle"></canvas>
+                        <div class="demo-overlay">
+                            <h3>Particle Wave</h3>
+                            <p>Interactive particle wave animation</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('particle-wave')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('particle-wave')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 2 -->
+                <div class="demo-card" data-demo="three-cube">
+                    <div class="demo-preview">
+                        <canvas id="preview-three"></canvas>
+                        <div class="demo-overlay">
+                            <h3>3D Rotating Cube</h3>
+                            <p>Interactive Three.js 3D scene</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('three-cube')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('three-cube')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 3 -->
+                <div class="demo-card" data-demo="gradient-animations">
+                    <div class="demo-preview">
+                        <div class="gradient-preview"></div>
+                        <div class="demo-overlay">
+                            <h3>Gradient Animations</h3>
+                            <p>Mesmerizing gradient transitions</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('gradient-animations')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('gradient-animations')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 4 -->
+                <div class="demo-card" data-demo="morphing-shapes">
+                    <div class="demo-preview">
+                        <canvas id="preview-morph"></canvas>
+                        <div class="demo-overlay">
+                            <h3>Morphing Shapes</h3>
+                            <p>Fluid shape morphing animation</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('morphing-shapes')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('morphing-shapes')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 5 -->
+                <div class="demo-card" data-demo="matrix-rain">
+                    <div class="demo-preview">
+                        <canvas id="preview-matrix"></canvas>
+                        <div class="demo-overlay">
+                            <h3>Matrix Rain</h3>
+                            <p>Classic matrix digital rain effect</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('matrix-rain')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('matrix-rain')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo 6 -->
+                <div class="demo-card" data-demo="galaxy-swirl">
+                    <div class="demo-preview">
+                        <canvas id="preview-galaxy"></canvas>
+                        <div class="demo-overlay">
+                            <h3>Galaxy Swirl</h3>
+                            <p>Stunning galaxy particle system</p>
+                            <div class="demo-actions">
+                                <button class="btn btn-view" onclick="openDemo('galaxy-swirl')">
+                                    <i class="fas fa-play"></i> View Demo
+                                </button>
+                                <button class="btn btn-download" onclick="downloadDemo('galaxy-swirl')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p>OasisFrontEndStudio is dedicated to pushing the boundaries of what's possible on the web. We create stunning, interactive demos that showcase the power of modern web technologies.</p>
+                    <div class="tech-stack">
+                        <h3>Technologies We Use</h3>
+                        <div class="tech-icons">
+                            <div class="tech-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Three.js</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-palette"></i>
+                                <span>Canvas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="6">0</div>
+                        <div class="stat-label">Demos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="1000">0</div>
+                        <div class="stat-label">Downloads</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="5000">0</div>
+                        <div class="stat-label">Views</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions or want to collaborate?</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/OasisFrontEndStudio" target="_blank">@OasisFrontEndStudio</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:contact@oasisfrontendstudio.com">contact@oasisfrontendstudio.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>OasisFrontEndStudio</span>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2025 OasisFrontEndStudio. All rights reserved.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/OasisFrontEndStudio" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Modal -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDemo()">&times;</span>
+            <div class="modal-body">
+                <iframe id="demoFrame"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/previews.js"></script>
+</body>
+</html>
